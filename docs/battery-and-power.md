@@ -1,0 +1,3 @@
+# Power and runtime
+Glasses have no battery. Neckband manufacturer manual specifies 3280mAh, approximately 3 hours with Luma Pro, and 1.5 hours recharge: https://www.viture.com/academy/neckband/pro
+Earlier 1.5–2W glasses draw is an unverified planning estimate, not a measurement. Neckband 18W charging claim requires verification. Runtime model: usable Wh / total average W. Example 5000mAh at 3.85V and 90% usable energy gives 17.3Wh; at 3.5W total, 4.95 hours. Record brightness, refresh, workload, host screen state, battery temperature and firmware. Use a meter that preserves DP Alt Mode; repeat three times and report mean/range. Never infer battery energy from mAh alone.
