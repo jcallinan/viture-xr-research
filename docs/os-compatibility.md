@@ -1,0 +1,3 @@
+# Operating systems
+Windows/macOS: official SpaceWalker and direct display. Android/iOS: SpaceWalker on compatible video-output devices; iOS advanced features may require adapter. Linux/SteamOS/ChromeOS: external display where DP output is supported; official SpaceWalker not established. SDK targets Windows, Linux, macOS, Android and Web. Neckband runs Android with Google Play; exact OS version, RAM/storage SKU, ADB and app deployment require verification. Glasses themselves run firmware, not standalone apps.
+Sources: https://www.viture.com/en-US/product/viture-luma-pro-xr-glasses and https://www.viture.com/en-US/product/viture-pro-neckband
